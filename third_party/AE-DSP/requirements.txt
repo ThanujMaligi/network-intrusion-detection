@@ -1,0 +1,8 @@
+# Core dependencies used by the released main-experiment scripts.
+numpy
+pandas
+scikit-learn
+lightgbm
+shap
+torch
+joblib
